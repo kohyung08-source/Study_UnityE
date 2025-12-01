@@ -40,57 +40,49 @@ public class Control : MonoBehaviour
                 Debug.Log("알 수 없는 과일입니다.");
                 break;
 
-        for (int i = 0; i < 5; i++)
-            {
-                Debug.Log("i 의 값: " + i);
-            }
+                for (int i = 0; i < 5; i++)
+                {
+                    Debug.Log("i 의 값: " + i);
+                }
 
 
-        while (a < 10)
-            {
-                Debug.Log("a 의 값: " + a);
-                a++;
-            }
-        do
-            {
-                Debug.Log("b의 값:" + b);
-                b--;
+                while (a < 10)
+                {
+                    Debug.Log("a 의 값: " + a);
+                    a++;
+                }
+                do
+                {
+                    Debug.Log("b의 값:" + b);
+                    b--;
 
-            } while (b > 0);
-        
-              string[] arr = new string[5];
+                } while (b > 0);
 
-              arr[0] = "강대원";
-              arr[1] = "민영희";
-              arr[2] = "박두팔";
-              arr[3] = "안선생";
-              arr[4] = "함수빈";
+                string[] arr = new string[5];
 
-            for (int i = 0; i < 6; i++)
-            {
+                arr[0] = "강대원";
+                arr[1] = "민영희";
+                arr[2] = "박두팔";
+                arr[3] = "안선생";
+                arr[4] = "함수빈";
+
+                for (int i = 0; i < 6; i++)
+                {
                     Debug.Log(arr[i]);
-            }
+                }
 
-            int[] scores = { 90, 85, 78, 92, 88 };
+                int[] scores = { 90, 85, 78, 92, 88 };
 
-            for (int i = 0; i < arr2.Length; i++)
-            {
-                   Debug.Log("배열의 값" + i + ": " + arr2[i]);
-            }
+                for (int i = 0; i < arr2.Length; i++)
+                {
+                    Debug.Log("배열의 값" + i + ": " + arr2[i]);
+                }
 
                 int[,] samsam = { { 1, 2, 3 }, { 4, 5, 6 }, { 7, 8, 9 }, { 10, 11, 12 } };
                 Debug.Log(samsam[3, 2]);
 
-
-
-
-
-            
-
-          
-
         }
-    }
 
+    }
 }
 

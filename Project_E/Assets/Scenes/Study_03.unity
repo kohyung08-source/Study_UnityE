@@ -160,12 +160,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 942874339}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0d17765456190db439d8489152c18c8d, type: 3}
+  m_Script: {fileID: 11500000, guid: a4058feffac3ac645a02d0eeeb280a72, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Control
-  a: 3
-  b: 10
-  fruit: "\uBC14\uB098\uB098"
+  a: 0
+  b: 0
+  fruit: 
   arr2: 000000000000000000000000
 --- !u!1 &1326863002
 GameObject:
